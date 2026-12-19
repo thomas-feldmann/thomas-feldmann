@@ -2,7 +2,7 @@
 
 IT support, Linux and game production · Düsseldorf area, Germany
 
-I spent eight years in international technical support at Synology. Since November 2026 I have led **Ant Wars**, a tactical insect hero shooter in Unreal Engine with public betas for Windows and Linux.
+I spent eight years in international technical support at Synology. Since November 2026 I have led **Ant Wars**, a tactical insect hero shooter in Unreal Engine with public betas for Windows, Linux and macOS.
 
 ## Ant Wars
 
