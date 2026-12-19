@@ -14,6 +14,16 @@ My part is game design, production, quality and operations: I decide on classes,
 
 I don't write code myself. Claude Code and Codex implement my decisions, and I check the results in the game.
 
+## Job Scout
+
+[![List of rated job ads next to an opened ad](https://raw.githubusercontent.com/thomas-feldmann/job-scout/main/docs/desktop.png)](https://github.com/thomas-feldmann/job-scout)
+
+A web application for job searches: it collects ads from company job boards, rates them by your own rules and keeps track of applications. Built with Python and SQLite, runs in Docker.
+
+I decided what it should do and set the rules. Claude Code wrote the code. All companies in the picture are invented.
+
+[Project page](https://github.com/thomas-feldmann/job-scout)
+
 ## What I work with
 
 - **Systems:** Linux (Debian, Fedora), Unraid, Synology DSM, Windows
