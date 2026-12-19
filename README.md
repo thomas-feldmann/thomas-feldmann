@@ -23,4 +23,4 @@ I don't write code myself. Claude Code and Codex implement my decisions, and I c
 
 ## Contact
 
-I'm looking for a position in technical support, system administration or the games industry, remote or in the Düsseldorf area. My [CV](https://ant-wars.org/cv.html) has the details and my contact address.
+I'm looking for a position in technical support, system administration or the games industry, remote or in the Düsseldorf area. My website has my CV and contact address: [English](https://feldmann-thomas.de/) · [German](https://feldmannthomas.de/)
