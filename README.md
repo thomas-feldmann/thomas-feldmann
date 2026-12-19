@@ -14,15 +14,23 @@ My part is game design, production, quality and operations: I decide on classes,
 
 I don't write code myself. Claude Code and Codex implement my decisions, and I check the results in the game.
 
-## Job Scout
+## PDF-to-Job
 
-[![List of rated job ads next to an opened ad](https://raw.githubusercontent.com/thomas-feldmann/job-scout/main/docs/desktop.png)](https://github.com/thomas-feldmann/job-scout)
+[![List of rated job ads next to an opened ad](https://raw.githubusercontent.com/thomas-feldmann/pdf-to-job/main/docs/desktop.png)](https://github.com/thomas-feldmann/pdf-to-job)
 
-A web application for job searches: it collects ads from company job boards, rates them by your own rules and keeps track of applications. Built with Python and SQLite, runs in Docker.
+**[Try it online with your own CV](https://feldmannthomas.de/pdf-to-job/?ref=github)** · [Project page](https://github.com/thomas-feldmann/pdf-to-job)
 
-I decided what it should do and set the rules. Claude Code wrote the code. All companies in the picture are invented.
+Upload your CV as a PDF and find jobs that fit. The web application collects ads from company job boards, explains its ratings and keeps track of applications. There is also an Android app. Built with Python and SQLite, runs in Docker.
 
-[Project page](https://github.com/thomas-feldmann/job-scout)
+All companies in the picture are invented.
+
+## Steam Store Extras
+
+[![Prices, Linux compatibility and jobs on a Steam store page](https://raw.githubusercontent.com/thomas-feldmann/steam-store-extras/main/docs/boxes.png)](https://github.com/thomas-feldmann/steam-store-extras)
+
+Shows prices of other shops, Linux compatibility and matching jobs at the studio, right on the store pages of the Steam client. [Project page](https://github.com/thomas-feldmann/steam-store-extras)
+
+For both projects, I decided what they should do. Claude Code wrote the code.
 
 ## What I work with
 
