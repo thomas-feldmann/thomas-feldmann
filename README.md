@@ -6,9 +6,9 @@ I spent eight years in international technical support at Synology. Since Novemb
 
 ## Ant Wars
 
-[![First-person view of an Acid Shooter facing three enemy ants on Root Warren](https://raw.githubusercontent.com/thomas-feldmann/ant-wars/main/images/nest.webp)](https://ant-wars.org/)
+[![First-person view of an Acid Shooter facing three enemy ants on Root Warren](https://raw.githubusercontent.com/thomas-feldmann/ant-wars/main/images/nest.webp)](https://ant-wars.org/?ref=github)
 
-[Website and downloads](https://ant-wars.org/) · [Project page](https://github.com/thomas-feldmann/ant-wars) · [Design brief](https://ant-wars.org/design.html) · [Discord](https://discord.gg/SfzCXXcbFH)
+[Website and downloads](https://ant-wars.org/?ref=github) · [Project page](https://github.com/thomas-feldmann/ant-wars) · [Design brief](https://ant-wars.org/design.html?ref=github) · [Discord](https://discord.gg/SfzCXXcbFH)
 
 My part is game design, production, quality and operations: I decide on classes, modes and map rules, brief freelancers, test every release and run the game servers.
 
@@ -23,4 +23,4 @@ I don't write code myself. Claude Code and Codex implement my decisions, and I c
 
 ## Contact
 
-I'm looking for a position in technical support, system administration or the games industry, remote or in the Düsseldorf area. My website has my CV and contact address: [English](https://feldmann-thomas.de/) · [German](https://feldmannthomas.de/)
+I'm looking for a position in technical support, system administration or the games industry, remote or in the Düsseldorf area. My website has my CV and contact address: [English](https://feldmann-thomas.de/?ref=github) · [German](https://feldmannthomas.de/?ref=github)
